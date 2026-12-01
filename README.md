@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=22db8d76" width="760" alt="GitHub activity — 11,474 total contributions, 99-day current streak, 99-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=dcc888bc" width="760" alt="GitHub activity — 11,751 total contributions, 99-day current streak, 99-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117700090613785088" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=6d659db2" width="260" alt="The FCC just gave SpaceX conditional authorization to launch up to 1 million &#x27;Starmind&#x27; satellites…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117683455149432878" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=0c4b8461" width="260" alt="The hacker who got into a U.S. 🇺🇸 intelligence system for open-source analysis apparently used…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117679216826538043" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=dc0df58b" width="260" alt="Check it out... I&#x27;ve been updating my personal #Productivity app, Rossino 🍅, and it&#x27;s really helped…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117707876796255569" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=b20ed3c5" width="260" alt="Anthropic is about to announce that ML-KEM, the encryption standard we were all told to adopt…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117707571462397827" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=4769bdc8" width="260" alt="Bye bye little robot. 👋🏼 🤖"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117706341226825288" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=46735a53" width="260" alt="The Clerk of the Circuit Court of Cook County&#x27;s online portal and case search have been dark since…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-11-30 02:08 AM CST_
+_Last updated: 2026-12-01 02:09 AM CST_
 <!-- README-STAMP:END -->
