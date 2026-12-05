@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=fcdf2c69" width="760" alt="GitHub activity — 11,985 total contributions, 103-day current streak, 103-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=dab814e4" width="760" alt="GitHub activity — 12,037 total contributions, 103-day current streak, 103-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117722738863637437" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=02e97a77" width="260" alt="Yesterday, I attended the Gartner Chicago CISO Community Executive Summit at Convene in Willis…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117718019560806698" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=d599bd0e" width="260" alt="Yesterday, I attended the Gartner Chicago CIO Community Executive Summit for the conversations—AI,…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117717299381794145" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=1f51ca7c" width="260" alt="Docker added an approval step for third-party AI agent kits, and a hole shipped in the same…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117730169772084391" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=41ed204a" width="260" alt="According to Google... If your website&#x27;s certificates still chain back to P-256 on March 15th,…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117722738863637437" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=02e97a77" width="260" alt="Yesterday, I attended the Gartner Chicago CISO Community Executive Summit at Convene in Willis…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117718019560806698" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=d599bd0e" width="260" alt="Yesterday, I attended the Gartner Chicago CIO Community Executive Summit for the conversations—AI,…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-04 02:06 AM CST_
+_Last updated: 2026-12-05 02:05 AM CST_
 <!-- README-STAMP:END -->
