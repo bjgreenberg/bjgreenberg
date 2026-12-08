@@ -6,10 +6,10 @@
 -->
 <!-- HERO BANNER — swap to assets/GitHub2026.png when the 2026 rebrand goes live -->
 <p align="center">
-  <img src="assets/GitHub-2026.09a.png" width="100%" alt="Brian Greenberg — CIO, RHR International · Forbes Technology Council · DePaul University" />
+  <img src="assets/GitHub-2026.09a.png" width="100%" alt="Brian Greenberg — CIO/CTO · Forbes Technology Council · DePaul University" />
 </p>
 
-# 👋 Hi, I'm Brian Greenberg
+# 👋 Hi, I'm Brian Greenberg <img src="assets/" width="100%" alt="Brian Greenberg — CIO/CTO · Forbes Technology Council · DePaul University" />
 
 - 🚀 Fractional & Interim CIO / CTO / CISO
 - 🎓 Cybersecurity Professor at DePaul University
