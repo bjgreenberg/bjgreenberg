@@ -9,7 +9,7 @@
   <img src="assets/GitHub-2026.09a.png" width="100%" alt="Brian Greenberg — CIO/CTO · Forbes Technology Council · DePaul University" />
 </p>
 
-# 👋 Hi, I'm Brian Greenberg <img src="assets/" width="100%" alt="Brian Greenberg — CIO/CTO · Forbes Technology Council · DePaul University" />
+# 👋 Hi, I'm Brian Greenberg <img src="assets/bg-comet.gif" width="100%" alt="Brian Greenberg — CIO/CTO · Forbes Technology Council · DePaul University" />
 
 - 🚀 Fractional & Interim CIO / CTO / CISO
 - 🎓 Cybersecurity Professor at DePaul University
