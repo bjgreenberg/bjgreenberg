@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=aead39b1" width="760" alt="GitHub activity — 12,282 total contributions, 107-day current streak, 107-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=4ba909bc" width="760" alt="GitHub activity — 12,336 total contributions, 109-day current streak, 109-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117754865662701095" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=492a11b6" width="260" alt="Anthropic just banned using Claude to break cryptography. And businesses should should be thinking…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117745505835115972" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=95c7a7bb" width="260" alt="The NSA just told everyone to &quot;immediately accelerate the transition to post-quantum cryptography…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117730169772084391" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=41ed204a" width="260" alt="According to Google... If your website&#x27;s certificates still chain back to P-256 on March 15th,…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117758852210321328" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=56886422" width="260" alt="A 🇨🇳 China-linked crime service is selling bot-check bypasses for as little as $1 per 1,000…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117756716083783874" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=0922ab47" width="260" alt="Microsoft’s president says losing human control of AI &quot;is no longer a theoretical risk, but a…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117754865662701095" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=492a11b6" width="260" alt="Anthropic just banned using Claude to break cryptography. And businesses should should be thinking…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-09 02:08 AM CST_
+_Last updated: 2026-12-10 02:08 AM CST_
 <!-- README-STAMP:END -->
