@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=5117fc2e" width="760" alt="GitHub activity — 12,354 total contributions, 110-day current streak, 110-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=c25cd62f" width="760" alt="GitHub activity — 12,365 total contributions, 110-day current streak, 110-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117762377559006437" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=c81c3c6b" width="260" alt="The DOJ expects your records to show what your AI actually did... and in my experience, most…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117758852210321328" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=56886422" width="260" alt="A 🇨🇳 China-linked crime service is selling bot-check bypasses for as little as $1 per 1,000…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117756716083783874" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=0922ab47" width="260" alt="Microsoft’s president says losing human control of AI &quot;is no longer a theoretical risk, but a…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117768155531861436" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=41bf5f09" width="260" alt="A 🇷🇺 Russian state-aligned group went after energy and government networks mostly by trying common…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117762377559006437" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=c81c3c6b" width="260" alt="The DOJ expects your records to show what your AI actually did... and in my experience, most…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117758852210321328" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=56886422" width="260" alt="A 🇨🇳 China-linked crime service is selling bot-check bypasses for as little as $1 per 1,000…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-11 02:07 AM CST_
+_Last updated: 2026-12-12 02:06 AM CST_
 <!-- README-STAMP:END -->
