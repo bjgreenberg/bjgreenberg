@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=95920599" width="760" alt="GitHub activity — 12,524 total contributions, 115-day current streak, 115-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=cefbb1b3" width="760" alt="GitHub activity — 12,563 total contributions, 115-day current streak, 115-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117787602646831038" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=223224a7" width="260" alt="I got the The Oracle…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117785987054489216" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=e76f404d" width="260" alt="🚨 KEEP CALM, they say. Panic? 🤷🏻‍♂️ Why?11/12 - Microsoft goes down11/13 - US flights grounded…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117785738389368548" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=4f752f13" width="260" alt="ChatGPT and Codex are reporting elevated error rates right now... and if your teams run part of…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117796351959528159" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=6780f508" width="260" alt="Attackers are moving up to 100 times faster with AI, a monthly patch cycle leaves your…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117787602646831038" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=223224a7" width="260" alt="I got the The Oracle…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117785987054489216" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=e76f404d" width="260" alt="🚨 KEEP CALM, they say. Panic? 🤷🏻‍♂️ Why?11/12 - Microsoft goes down11/13 - US flights grounded…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-16 02:07 AM CST_
+_Last updated: 2026-12-17 02:06 AM CST_
 <!-- README-STAMP:END -->
