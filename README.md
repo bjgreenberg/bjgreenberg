@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=cefbb1b3" width="760" alt="GitHub activity — 12,563 total contributions, 115-day current streak, 115-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=e392d275" width="760" alt="GitHub activity — 12,612 total contributions, 117-day current streak, 117-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -35,7 +35,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- FEATURED-PROJECT:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=bed6c194" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 199 stars · 22 forks"/></a>
+  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=b16735b8" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 200 stars · 22 forks"/></a>
 </p>
 <p align="center">
   Install it in Claude Code: <code>/plugin marketplace add bjgreenberg/senior-engineering-partner</code> → <code>/plugin install senior-engineering-partner@bjgreenberg</code>
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117796351959528159" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=6780f508" width="260" alt="Attackers are moving up to 100 times faster with AI, a monthly patch cycle leaves your…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117787602646831038" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=223224a7" width="260" alt="I got the The Oracle…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117785987054489216" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=e76f404d" width="260" alt="🚨 KEEP CALM, they say. Panic? 🤷🏻‍♂️ Why?11/12 - Microsoft goes down11/13 - US flights grounded…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117802955940971250" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=63391630" width="260" alt="A federal judge just ruled that letting an AI agent read confidential files counts as sharing…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117802012181806626" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=4c3bb8e9" width="260" alt="The executives closest to your technology think it&#x27;s in much better shape than your CEO and board…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117796351959528159" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=6780f508" width="260" alt="Attackers are moving up to 100 times faster with AI, a monthly patch cycle leaves your…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-17 02:06 AM CST_
+_Last updated: 2026-12-18 02:05 AM CST_
 <!-- README-STAMP:END -->
