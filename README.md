@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=02070d67" width="760" alt="GitHub activity — 12,658 total contributions, 117-day current streak, 117-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=29c50739" width="760" alt="GitHub activity — 12,703 total contributions, 118-day current streak, 118-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117807792884170088" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=304b81df" width="260" alt="LinkedIn is on the list of platforms 🇺🇸 U.S. Immigration and Customs Enforcement plans to watch in…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117802955940971250" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=63391630" width="260" alt="A federal judge just ruled that letting an AI agent read confidential files counts as sharing…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117802012181806626" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=4c3bb8e9" width="260" alt="The executives closest to your technology think it&#x27;s in much better shape than your CEO and board…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117815461488581471" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=4276a1ae" width="260" alt="A university president citing a poll his own school commissioned is making a sales case for…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117813338362047933" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=f84cc26b" width="260" alt="Epic Systems says one buyer paid $300,000 a month for patient records pulled through national…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117807792884170088" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=304b81df" width="260" alt="LinkedIn is on the list of platforms 🇺🇸 U.S. Immigration and Customs Enforcement plans to watch in…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-19 02:05 AM CST_
+_Last updated: 2026-12-20 02:05 AM CST_
 <!-- README-STAMP:END -->
