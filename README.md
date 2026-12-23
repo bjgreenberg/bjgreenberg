@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=a7f1da9a" width="760" alt="GitHub activity — 12,811 total contributions, 121-day current streak, 121-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=82755218" width="760" alt="GitHub activity — 12,884 total contributions, 121-day current streak, 121-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117825957437408909" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=9d60d849" width="260" alt="An OpenAI employee got around the company&#x27;s own safety restrictions and put an unvetted model on…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117824778931199276" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=73d63b5d" width="260" alt="The Stanford Encyclopedia of Philosophy more than tripled its new entries in a single year because…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117819469568708108" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=047733b0" width="260" alt="A &quot;reason for search&quot; box on sensitive data does nothing if nobody reads what people type into it,…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117832446333412371" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=e9911913" width="260" alt="A worm called AI Hulud has been planted in more than 400 GitHub repositories, and it steals…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117831150309725791" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=a15651cf" width="260" alt="A ransomware attack on Thanksgiving Day took down the Cook County court clerk&#x27;s online systems, and…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117830324961879245" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=9f056191" width="260" alt="When the CEO asks about post-quantum risk before the CISO brings it up, the budget conversation…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-22 02:06 AM CST_
+_Last updated: 2026-12-23 02:06 AM CST_
 <!-- README-STAMP:END -->
