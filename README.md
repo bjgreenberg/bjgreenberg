@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=e731aa42" width="760" alt="GitHub activity — 12,991 total contributions, 123-day current streak, 123-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=bf642148" width="760" alt="GitHub activity — 13,044 total contributions, 123-day current streak, 123-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -35,7 +35,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- FEATURED-PROJECT:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=95ea21be" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 201 stars · 22 forks"/></a>
+  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=a2ec9329" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 203 stars · 23 forks"/></a>
 </p>
 <p align="center">
   Install it in Claude Code: <code>/plugin marketplace add bjgreenberg/senior-engineering-partner</code> → <code>/plugin install senior-engineering-partner@bjgreenberg</code>
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117835988630043042" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=59120eb0" width="260" alt="🇧🇷 Brazil&#x27;s new Digital Markets Law can affect a company earning about $1 billion a year in Brazil…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117832446333412371" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=e9911913" width="260" alt="A worm called AI Hulud has been planted in more than 400 GitHub repositories, and it steals…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117831150309725791" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=a15651cf" width="260" alt="A ransomware attack on Thanksgiving Day took down the Cook County court clerk&#x27;s online systems, and…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117841646332370571" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=9ba4ec54" width="260" alt="Nvidia&#x27;s new chief compliance officer will report to CEO Jensen Huang... so the person enforcing…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117835988630043042" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=defe31fb" width="260" alt="🇧🇷 Brazil&#x27;s new Digital Markets Law can affect a company earning about $1 billion a year in Brazil…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117832446333412371" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=e9911913" width="260" alt="A worm called AI Hulud has been planted in more than 400 GitHub repositories, and it steals…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-24 02:06 AM CST_
+_Last updated: 2026-12-25 02:05 AM CST_
 <!-- README-STAMP:END -->
