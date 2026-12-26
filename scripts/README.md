@@ -1,6 +1,6 @@
 # Profile README automation
 
-Last updated: 2026-10-30 09:17 PM CDT
+Last updated: 2026-11-30 12:12 PM CST
 
 [![CI](https://github.com/bjgreenberg/bjgreenberg/actions/workflows/ci.yml/badge.svg)](https://github.com/bjgreenberg/bjgreenberg/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../LICENSE)
@@ -265,6 +265,11 @@ scripts/typecheck.sh    # mypy --strict, every .py file
 pytest -q scripts
 ```
 
-Both jobs are **non-gating by design** — `main` has no branch protection (the daily
+Pull requests also run `.github/workflows/changelog-check.yml`. It checks the
+SHA-256 of `scripts/changelog.py`, a pinned copy of the shared changelog parser
+that is never edited here, then runs it in report mode. A changed copy fails the
+run; a changelog problem is only a warning.
+
+The two `ci.yml` jobs and this check are **non-gating by design** — `main` has no branch protection (the daily
 bot commits directly; documented exemption) — so a red run is an email alarm,
 not a merge gate.
