@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=dceb3aaf" width="760" alt="GitHub activity — 13,072 total contributions, 124-day current streak, 124-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=921ba319" width="760" alt="GitHub activity — 13,082 total contributions, 125-day current streak, 125-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -35,7 +35,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- FEATURED-PROJECT:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=a2ec9329" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 203 stars · 23 forks"/></a>
+  <a href="https://github.com/bjgreenberg/senior-engineering-partner" target="_blank" rel="noopener noreferrer"><img src="assets/featured_card.png?v=641da25a" width="760" alt="Featured project — bjgreenberg/senior-engineering-partner: Python · Apache-2.0 · v1.32.0 · 203 stars · 22 forks"/></a>
 </p>
 <p align="center">
   Install it in Claude Code: <code>/plugin marketplace add bjgreenberg/senior-engineering-partner</code> → <code>/plugin install senior-engineering-partner@bjgreenberg</code>
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117847309857771354" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=62099dd4" width="260" alt="The skills.sh directory ranked a Windows password stealer as its #1 trending coding-agent skill...…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117841646332370571" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=9ba4ec54" width="260" alt="Nvidia&#x27;s new chief compliance officer will report to CEO Jensen Huang... so the person enforcing…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117835988630043042" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=defe31fb" width="260" alt="🇧🇷 Brazil&#x27;s new Digital Markets Law can affect a company earning about $1 billion a year in Brazil…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117853088765695507" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=c70a2928" width="260" alt="Google and Samsung built their new Android XR glasses so the wearer can&#x27;t cover or switch off the…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117847309857771354" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=62099dd4" width="260" alt="The skills.sh directory ranked a Windows password stealer as its #1 trending coding-agent skill...…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117841646332370571" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=9ba4ec54" width="260" alt="Nvidia&#x27;s new chief compliance officer will report to CEO Jensen Huang... so the person enforcing…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-26 02:05 AM CST_
+_Last updated: 2026-12-27 02:05 AM CST_
 <!-- README-STAMP:END -->
