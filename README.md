@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=921ba319" width="760" alt="GitHub activity — 13,082 total contributions, 125-day current streak, 125-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=3246e5db" width="760" alt="GitHub activity — 13,104 total contributions, 127-day current streak, 127-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117853088765695507" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=c70a2928" width="260" alt="Google and Samsung built their new Android XR glasses so the wearer can&#x27;t cover or switch off the…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117847309857771354" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=62099dd4" width="260" alt="The skills.sh directory ranked a Windows password stealer as its #1 trending coding-agent skill...…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117841646332370571" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=9ba4ec54" width="260" alt="Nvidia&#x27;s new chief compliance officer will report to CEO Jensen Huang... so the person enforcing…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117858989853508052" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=94744653" width="260" alt="The 🇺🇸 U.S. Justice Department has unsealed an indictment of two alleged ShinyHunters hackers, and…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117853088765695507" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=c70a2928" width="260" alt="Google and Samsung built their new Android XR glasses so the wearer can&#x27;t cover or switch off the…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117847309857771354" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=62099dd4" width="260" alt="The skills.sh directory ranked a Windows password stealer as its #1 trending coding-agent skill...…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-27 02:05 AM CST_
+_Last updated: 2026-12-28 02:06 AM CST_
 <!-- README-STAMP:END -->
