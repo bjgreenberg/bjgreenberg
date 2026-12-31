@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=0642d039" width="760" alt="GitHub activity — 13,189 total contributions, 128-day current streak, 128-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=db8823ba" width="760" alt="GitHub activity — 13,230 total contributions, 129-day current streak, 129-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117869841105291014" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=04522d55" width="260" alt="New York City just passed a law that bans online retailers from using personal information like…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117864178104599620" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=17683dd8" width="260" alt="Do AI projects meant to do good need public impact assessments? Because a compliance audit won&#x27;t…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117858989853508052" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=94744653" width="260" alt="The 🇺🇸 U.S. Justice Department has unsealed an indictment of two alleged ShinyHunters hackers, and…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117875504081030127" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=bd3a97df" width="260" alt="According to Tech2Exec, switching employers is often the fastest way for tech professionals to…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117869841105291014" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=04522d55" width="260" alt="New York City just passed a law that bans online retailers from using personal information like…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117864178104599620" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=17683dd8" width="260" alt="Do AI projects meant to do good need public impact assessments? Because a compliance audit won&#x27;t…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2026-12-30 02:06 AM CST_
+_Last updated: 2026-12-31 02:06 AM CST_
 <!-- README-STAMP:END -->
