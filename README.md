@@ -27,7 +27,7 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- ACTIVITY-CARD:START -->
 <p align="center">
-  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=310b7fca" width="760" alt="GitHub activity — 13,236 total contributions, 130-day current streak, 130-day longest streak"/></a>
+  <a href="https://github.com/bjgreenberg" target="_blank" rel="noopener noreferrer"><img src="assets/activity_card.png?v=e6b01c3d" width="760" alt="GitHub activity — 13,237 total contributions, 131-day current streak, 131-day longest streak"/></a>
 </p>
 <!-- ACTIVITY-CARD:END -->
 
@@ -64,9 +64,9 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 
 <!-- MASTODON-POST-LIST:START -->
 <p align="center">
-  <a href="https://infosec.exchange/@brian_greenberg/117881403945773019" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=ae4255ad" width="260" alt="Wall Street knocked 25% off the value of software-as-a-service companies early this year because…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117875504081030127" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=bd3a97df" width="260" alt="According to Tech2Exec, switching employers is often the fastest way for tech professionals to…"/></a>
-  <a href="https://infosec.exchange/@brian_greenberg/117869841105291014" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=04522d55" width="260" alt="New York City just passed a law that bans online retailers from using personal information like…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117887183149415354" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_1.png?v=fea8a2c2" width="260" alt="Perfectionist leaders slow down decisions and hold their teams back, according to an executive…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117881403945773019" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_2.png?v=ae4255ad" width="260" alt="Wall Street knocked 25% off the value of software-as-a-service companies early this year because…"/></a>
+  <a href="https://infosec.exchange/@brian_greenberg/117875504081030127" target="_blank" rel="noopener noreferrer"><img src="assets/masto_card_3.png?v=bd3a97df" width="260" alt="According to Tech2Exec, switching employers is often the fastest way for tech professionals to…"/></a>
 </p>
 <!-- MASTODON-POST-LIST:END -->
 
@@ -119,5 +119,5 @@ I build AI-native systems for the modern enterprise, teach the next generation o
 > "Technology is only as powerful as the intentions of the people behind it."
 
 <!-- README-STAMP:START -->
-_Last updated: 2027-01-01 02:06 AM CST_
+_Last updated: 2027-01-02 02:05 AM CST_
 <!-- README-STAMP:END -->
